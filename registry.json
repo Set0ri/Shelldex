@@ -1435,6 +1435,8 @@
     {
       "slug": "orbi_navy_3x",
       "id": "orbi_navy_3x_shimeji",
+      "family": "Orbi Navy",
+      "variation": "Blue Hour",
       "name": "Orbi Navy · Blue Hour",
       "shortName": "Orbi Navy",
       "category": "Originals",
@@ -1461,6 +1463,8 @@
     {
       "slug": "orbi_pink_3x",
       "id": "orbi_pink_3x_shimeji",
+      "family": "Orbi Pink",
+      "variation": "Sugar Orbit",
       "name": "Orbi Pink · Sugar Orbit",
       "shortName": "Orbi Pink",
       "category": "Originals",
@@ -4722,6 +4726,8 @@
     {
       "slug": "orbi_navy",
       "id": "orbi_navy_shimeji",
+      "family": "Orbi Navy",
+      "variation": "Classic",
       "name": "Orbi Navy",
       "status": "Approved",
       "starter": true,
@@ -4730,6 +4736,8 @@
     {
       "slug": "orbi_pink",
       "id": "orbi_pink_shimeji",
+      "family": "Orbi Pink",
+      "variation": "Classic",
       "name": "Orbi Pink",
       "status": "Approved",
       "starter": true,

@@ -19,6 +19,11 @@ assert all('downloadUrl' not in r and 'zipFile' not in r for r in included)
 rows = active['shells'] + included
 assert len({r['id'] for r in rows}) == len({r['slug'] for r in rows}) == len(rows)
 assert all(not r.get('localOnly') for r in rows)
+by_slug = {row['slug']: row for row in rows}
+for base, family, edition in [('orbi_navy', 'Orbi Navy', 'Blue Hour'), ('orbi_pink', 'Orbi Pink', 'Sugar Orbit')]:
+    for slug, style in [(base, 'Classic'), (base + '_3x', edition)]:
+        row = by_slug[slug]
+        assert (row['family'], row['variation']) == (family, style), slug
 assert all(r['id'] == r['slug'] + '_shimeji' for r in active['shells'])
 starters = sorted(r['starterOrder'] for r in rows if r.get('starter'))
 assert starters == list(range(1, len(starters)+1))
