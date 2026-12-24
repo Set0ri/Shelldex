@@ -4,9 +4,13 @@ Browse 100 companions for [GhostShell](https://github.com/Set0ri/GhostShell-OSS)
 
 On desktop, open **Shelldex → Browse packs**, select a shell and choose **Install**. Downloadable starters appear in **Starters** once installed. You can also save the matching ZIP in `Shelldex/zips/` beside the app checkout to install offline. The app reads [registry.json](registry.json), remembers the last valid catalog for offline browsing and verifies each download before installation.
 
+Orbi Navy and Orbi Pink are separate characters. Orbi Navy has Classic and Blue Hour styles. Orbi Pink has Classic and Sugar Orbit. Each can be deployed independently.
+
 ## Register a community shell
 
 Add one entry to `shells` and update `count`. Use a permanent lowercase slug, its `_shimeji` ID, a name, creator, artwork terms, byte size and SHA-256. Link the ZIP to a pinned commit in this repository or a release asset. Use the same registration process for every rendering style and action profile. Keep private artwork and unpublished downloads out of the public registry.
+
+For multiple styles of one character, set the same `family` and a distinct `variation` on each entry, including built-in editions. Use separate families for different characters.
 
 The same file includes the `included` records for companions already shipped with GhostShell. These have stable IDs and no download URLs. The count covers the installable records so earlier apps can still read this file. For a default roster entry, set `starter` and a unique, consecutive `starterOrder`. Keep the download URLs in the version 1 feed compatible with clients using the former repository name. Use the current repository name in links for readers. Update the checksums and review list, then run `python3 verify.py`. Pass a directory containing the release ZIPs to check those files too.
 
