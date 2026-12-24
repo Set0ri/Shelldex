@@ -684,7 +684,7 @@
     "slug": "brio_24fps",
     "starter": true,
     "source": "download",
-    "status": "Playback pending",
+    "status": "Approved",
     "detail": "114 actions"
   },
   {
@@ -804,6 +804,14 @@
     "name": "Mother",
     "status": "Approved",
     "detail": "114 actions · 5,128 frames",
+    "starter": true,
+    "source": "download"
+  },
+  {
+    "slug": "brio_lantern_ink",
+    "name": "Brio · Lantern Ink",
+    "status": "Approved",
+    "detail": "114 actions · 229 transitions · Lantern Ink 3D",
     "starter": true,
     "source": "download"
   }
