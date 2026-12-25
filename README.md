@@ -1,12 +1,14 @@
 # ShellDex
 
-Browse 101 companions for [GhostShell](https://github.com/Set0ri/GhostShell-OSS). The 88 downloads include HD editions of Mother and Kaajal. Builds with their offline versions can use the same entries to upgrade. A star marks one of the 43 starters. Each edition keeps a separate ID so existing saves can still open older editions.
+Browse 102 companions for [GhostShell](https://github.com/Set0ri/GhostShell-OSS). The 89 downloads include HD editions of Mother and Kaajal. Builds with their offline versions can use the same entries to upgrade. A star marks one of the 44 starters. Each edition keeps a separate ID so existing saves can still open older editions.
 
 On desktop, open **Shelldex → Browse packs**, select a shell and choose **Install**. Downloadable starters appear in **Starters** once installed. You can also save the matching ZIP in `Shelldex/zips/` beside the app checkout to install offline. The app reads [registry.json](registry.json), remembers the last valid catalog for offline browsing and verifies each download before installation.
 
 Orbi Navy and Orbi Pink are separate characters. Orbi Navy has Classic and Blue Hour styles. Orbi Pink has Classic and Sugar Orbit. Each can be deployed independently.
 
 [Brio · Lantern Ink](#shell-brio_lantern_ink) adds 114 actions and 229 transitions. It has its own starter slot and keeps the original Brio available.
+
+[Mote · Ginkgo](#shell-mote_ginkgo) brings a porcelain shell and a copper winding key to 114 actions and 229 transitions. You can keep [Mote](#shell-mote_24fps) and Ginkgo installed together.
 
 ## Register a community shell
 
@@ -18,9 +20,9 @@ The same file includes the `included` records for companions already shipped wit
 
 The [review list](review.json) tracks playback review separately from availability. The 17 [new arrivals](https://github.com/Set0ri/Shelldex/releases/tag/shells-2026.12.17) have passed archive and installation checks. Previous editions remain in the [archive](archive/registry.json).
 
-[Playback pending](#playback-pending-16) · [Approved](#approved-26) · [Needs work](#needs-work-59) · [To do](#to-do-1) · [Artwork terms](#credits-and-terms)
+[Playback pending](#playback-pending-16) · [Approved](#approved-27) · [Needs work](#needs-work-59) · [To do](#to-do-1) · [Artwork terms](#credits-and-terms)
 
-[![All 101 shells, including 13 built-in exclusives and 88 community downloads](shelldex.png)](shelldex.png)
+[![All 102 shells, including 13 built-in exclusives and 89 community downloads](shelldex.png)](shelldex.png)
 
 Find a portrait by number in the tables below. Select the file size to download the shell.
 
@@ -40,16 +42,16 @@ Read each pack’s author and license in the registry and its manifest. Packs ma
 | 43 · ★ Ignis · Papercraft | <a id="shell-ignis_papercraft_3x"></a>`ignis_papercraft_3x` | 114 actions | [295.8 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/ignis_papercraft_3x.zip) |
 | 56 · ★ Makima | <a id="shell-makima_24fps"></a>`makima_24fps` | 114 actions | [155.5 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/makima_24fps.zip) |
 | 60 · ★ Mote | <a id="shell-mote_24fps"></a>`mote_24fps` | 114 actions | [266.9 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/mote_24fps.zip) |
-| 62 · ★ Nami · East Blue | <a id="shell-nami_east_blue_3x"></a>`nami_east_blue_3x` | 114 actions | [102.8 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/nami_east_blue_3x.zip) |
-| 63 · ★ Nami · Scarlet | <a id="shell-nami_scarlet_3x"></a>`nami_scarlet_3x` | 114 actions | [91.3 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/nami_scarlet_3x.zip) |
-| 64 · ★ Nami · Sunwash | <a id="shell-nami_sunwash_3x"></a>`nami_sunwash_3x` | 114 actions | [95.8 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/nami_sunwash_3x.zip) |
-| 65 · ★ Nezuko · Chopper light | <a id="shell-nezuko_snow_blossom_3x"></a>`nezuko_snow_blossom_3x` | 114 actions | [104.2 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/nezuko_snow_blossom_3x.zip) |
-| 68 · ★ Olo | <a id="shell-olo_24fps"></a>`olo_24fps` | 114 actions | [284.6 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/olo_24fps.zip) |
-| 75 · ★ Reze · Paper Eclipse | <a id="shell-reze_paper_violet_3x"></a>`reze_paper_violet_3x` | 114 actions | [85.4 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/reze_paper_violet_3x.zip) |
-| 88 · ★ Starlight Witch · Paper Astrolabe | <a id="shell-starlight_witch_paper_3x"></a>`starlight_witch_paper_3x` | 114 actions | [95.1 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/starlight_witch_paper_3x.zip) |
-| 100 · ★ Yoruichi · Sunset arc | <a id="shell-yoruichi_sunset_arc_3x"></a>`yoruichi_sunset_arc_3x` | 122 actions | [92.5 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/yoruichi_sunset_arc_3x.zip) |
+| 63 · ★ Nami · East Blue | <a id="shell-nami_east_blue_3x"></a>`nami_east_blue_3x` | 114 actions | [102.8 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/nami_east_blue_3x.zip) |
+| 64 · ★ Nami · Scarlet | <a id="shell-nami_scarlet_3x"></a>`nami_scarlet_3x` | 114 actions | [91.3 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/nami_scarlet_3x.zip) |
+| 65 · ★ Nami · Sunwash | <a id="shell-nami_sunwash_3x"></a>`nami_sunwash_3x` | 114 actions | [95.8 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/nami_sunwash_3x.zip) |
+| 66 · ★ Nezuko · Chopper light | <a id="shell-nezuko_snow_blossom_3x"></a>`nezuko_snow_blossom_3x` | 114 actions | [104.2 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/nezuko_snow_blossom_3x.zip) |
+| 69 · ★ Olo | <a id="shell-olo_24fps"></a>`olo_24fps` | 114 actions | [284.6 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/olo_24fps.zip) |
+| 76 · ★ Reze · Paper Eclipse | <a id="shell-reze_paper_violet_3x"></a>`reze_paper_violet_3x` | 114 actions | [85.4 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/reze_paper_violet_3x.zip) |
+| 89 · ★ Starlight Witch · Paper Astrolabe | <a id="shell-starlight_witch_paper_3x"></a>`starlight_witch_paper_3x` | 114 actions | [95.1 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/starlight_witch_paper_3x.zip) |
+| 101 · ★ Yoruichi · Sunset arc | <a id="shell-yoruichi_sunset_arc_3x"></a>`yoruichi_sunset_arc_3x` | 122 actions | [92.5 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/yoruichi_sunset_arc_3x.zip) |
 
-## Approved (26)
+## Approved (27)
 
 | Shell | ID | Review | Install |
 | --- | --- | --- | --- |
@@ -67,18 +69,19 @@ Read each pack’s author and license in the registry and its manifest. Packs ma
 | 53 · ★ Luffy · Gear 5 Toon | <a id="shell-luffy_gear5_toon_6x"></a>`luffy_gear5_toon_6x` | Reviewed HD edition | [375.4 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/luffy_gear5_toon_6x.zip) |
 | 54 · ★ Luffy · ShellLoom HD v2 | <a id="shell-luffy_reed_hd_v2"></a>`luffy_reed_hd_v2` | 110/110 required actions | [43.0 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/luffy_reed_hd_v2.zip) |
 | 58 · ★ Milk | <a id="shell-milk_pastoral_hd"></a>`milk_pastoral_hd` | 67/67 required actions | [943.1 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/milk_pastoral_hd.zip) |
-| 61 · ★ Mother | <a id="shell-mother"></a>`mother` | 114 actions · 5,128 frames | [163.0 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.19/mother.zip) |
-| 67 · ★ Oden | <a id="shell-nightlight_pastoral_hd"></a>`nightlight_pastoral_hd` | 67/67 required actions | [975.0 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/nightlight_pastoral_hd.zip) |
+| 61 · ★ Mote · Ginkgo | <a id="shell-mote_ginkgo"></a>`mote_ginkgo` | 114 actions + 229 transitions | [247.6 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.25/mote_ginkgo.zip) |
+| 62 · ★ Mother | <a id="shell-mother"></a>`mother` | 114 actions · 5,128 frames | [163.0 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.19/mother.zip) |
+| 68 · ★ Oden | <a id="shell-nightlight_pastoral_hd"></a>`nightlight_pastoral_hd` | 67/67 required actions | [975.0 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/nightlight_pastoral_hd.zip) |
 | 03 · ★ Orbi Navy | <a id="shell-orbi_navy"></a>`orbi_navy` | Classic moves | built-in |
-| 69 · ★ Orbi Navy · Blue Hour | <a id="shell-orbi_navy_3x"></a>`orbi_navy_3x` | 110/110 required actions | [53.5 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/orbi_navy_3x.zip) |
+| 70 · ★ Orbi Navy · Blue Hour | <a id="shell-orbi_navy_3x"></a>`orbi_navy_3x` | 110/110 required actions | [53.5 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/orbi_navy_3x.zip) |
 | 04 · ★ Orbi Pink | <a id="shell-orbi_pink"></a>`orbi_pink` | Classic moves | built-in |
-| 70 · ★ Orbi Pink · Sugar Orbit | <a id="shell-orbi_pink_3x"></a>`orbi_pink_3x` | 110/110 required actions | [53.8 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/orbi_pink_3x.zip) |
-| 73 · ★ Raven · Cut Paper | <a id="shell-raven_paper_4x"></a>`raven_paper_4x` | 110/110 required actions | [180.1 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/raven_paper_4x.zip) |
-| 76 · ★ Rubber Pirate | <a id="shell-rubber_pirate"></a>`rubber_pirate` | Classic moves | [6.3 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/rubber_pirate.zip) |
-| 83 · ★ Shadow Wolf · Kuro Okami | <a id="shell-shadow_wolf_3x"></a>`shadow_wolf_3x` | Reviewed HD edition | [90.1 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/shadow_wolf_3x.zip) |
-| 93 · ★ Toko | <a id="shell-aria_reef_3x"></a>`aria_reef_3x` | 110/110 required actions | [79.5 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/aria_reef_3x.zip) |
+| 71 · ★ Orbi Pink · Sugar Orbit | <a id="shell-orbi_pink_3x"></a>`orbi_pink_3x` | 110/110 required actions | [53.8 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/orbi_pink_3x.zip) |
+| 74 · ★ Raven · Cut Paper | <a id="shell-raven_paper_4x"></a>`raven_paper_4x` | 110/110 required actions | [180.1 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/raven_paper_4x.zip) |
+| 77 · ★ Rubber Pirate | <a id="shell-rubber_pirate"></a>`rubber_pirate` | Classic moves | [6.3 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/rubber_pirate.zip) |
+| 84 · ★ Shadow Wolf · Kuro Okami | <a id="shell-shadow_wolf_3x"></a>`shadow_wolf_3x` | Reviewed HD edition | [90.1 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/shadow_wolf_3x.zip) |
+| 94 · ★ Toko | <a id="shell-aria_reef_3x"></a>`aria_reef_3x` | 110/110 required actions | [79.5 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/aria_reef_3x.zip) |
 | 12 · ★ Toko Classic | <a id="shell-aria"></a>`aria` | Classic moves | built-in |
-| 101 · ★ Zero Two · ShellLoom HD v2 | <a id="shell-zero_two_mesh_hd_v2"></a>`zero_two_mesh_hd_v2` | 110/110 required actions | [41.7 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/zero_two_mesh_hd_v2.zip) |
+| 102 · ★ Zero Two · ShellLoom HD v2 | <a id="shell-zero_two_mesh_hd_v2"></a>`zero_two_mesh_hd_v2` | 110/110 required actions | [41.7 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/zero_two_mesh_hd_v2.zip) |
 
 ## Needs work (59)
 
@@ -117,32 +120,32 @@ Read each pack’s author and license in the registry and its manifest. Packs ma
 | 55 · Lunar Lounger | <a id="shell-lunar_lounger"></a>`lunar_lounger` | Awaiting review | [65.7 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/lunar_lounger.zip) |
 | 57 · Masked Tactician | <a id="shell-masked_tactician"></a>`masked_tactician` | Remake queued | [44.4 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/masked_tactician.zip) |
 | 59 · Moon Guardian | <a id="shell-moon_guardian"></a>`moon_guardian` | Remake queued | [2.7 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/moon_guardian.zip) |
-| 66 · Ocean Paladin | <a id="shell-ocean_paladin"></a>`ocean_paladin` | Remake queued | [2.2 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/ocean_paladin.zip) |
-| 71 · Plugsuit Pilot Zero | <a id="shell-plugsuit_pilot_zero"></a>`plugsuit_pilot_zero` | Remake queued | [28.9 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/plugsuit_pilot_zero.zip) |
-| 72 · Prism Netrunner | <a id="shell-prism_netrunner"></a>`prism_netrunner` | Awaiting review | [27.8 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/prism_netrunner.zip) |
-| 74 · ★ Raven · Gothic Etching | <a id="shell-raven_etching_4x"></a>`raven_etching_4x` | Awaiting review | [183.0 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/raven_etching_4x.zip) |
-| 77 · Ruby Idol | <a id="shell-ruby_idol"></a>`ruby_idol` | Remake queued | [1.2 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/ruby_idol.zip) |
-| 78 · Scarlet Duelist | <a id="shell-scarlet_duelist"></a>`scarlet_duelist` | Remake queued | [14.6 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/scarlet_duelist.zip) |
-| 79 · Serpent Duelist | <a id="shell-serpent_duelist"></a>`serpent_duelist` | Awaiting review | [42.9 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/serpent_duelist.zip) |
-| 80 · Serpent Heiress | <a id="shell-serpent_heiress"></a>`serpent_heiress` | Remake queued | [15.8 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/serpent_heiress.zip) |
-| 81 · Shadow Mystic | <a id="shell-shadow_mystic"></a>`shadow_mystic` | Awaiting review | [30.8 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/shadow_mystic.zip) |
-| 82 · Shadow Wolf | <a id="shell-shadow_wolf"></a>`shadow_wolf` | Older edition | [17.5 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/shadow_wolf.zip) |
-| 84 · Skate Cadet | <a id="shell-skate_cadet"></a>`skate_cadet` | Awaiting review | [1.2 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/skate_cadet.zip) |
-| 85 · Slingshot Inventor | <a id="shell-slingshot_inventor"></a>`slingshot_inventor` | Remake queued | [2.0 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/slingshot_inventor.zip) |
-| 86 · Soul Bard | <a id="shell-soul_bard"></a>`soul_bard` | Remake queued | [1.3 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/soul_bard.zip) |
-| 87 · Spatial Surgeon | <a id="shell-spatial_surgeon"></a>`spatial_surgeon` | Remake queued | [6.1 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/spatial_surgeon.zip) |
+| 67 · Ocean Paladin | <a id="shell-ocean_paladin"></a>`ocean_paladin` | Remake queued | [2.2 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/ocean_paladin.zip) |
+| 72 · Plugsuit Pilot Zero | <a id="shell-plugsuit_pilot_zero"></a>`plugsuit_pilot_zero` | Remake queued | [28.9 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/plugsuit_pilot_zero.zip) |
+| 73 · Prism Netrunner | <a id="shell-prism_netrunner"></a>`prism_netrunner` | Awaiting review | [27.8 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/prism_netrunner.zip) |
+| 75 · ★ Raven · Gothic Etching | <a id="shell-raven_etching_4x"></a>`raven_etching_4x` | Awaiting review | [183.0 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/raven_etching_4x.zip) |
+| 78 · Ruby Idol | <a id="shell-ruby_idol"></a>`ruby_idol` | Remake queued | [1.2 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/ruby_idol.zip) |
+| 79 · Scarlet Duelist | <a id="shell-scarlet_duelist"></a>`scarlet_duelist` | Remake queued | [14.6 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/scarlet_duelist.zip) |
+| 80 · Serpent Duelist | <a id="shell-serpent_duelist"></a>`serpent_duelist` | Awaiting review | [42.9 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/serpent_duelist.zip) |
+| 81 · Serpent Heiress | <a id="shell-serpent_heiress"></a>`serpent_heiress` | Remake queued | [15.8 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/serpent_heiress.zip) |
+| 82 · Shadow Mystic | <a id="shell-shadow_mystic"></a>`shadow_mystic` | Awaiting review | [30.8 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/shadow_mystic.zip) |
+| 83 · Shadow Wolf | <a id="shell-shadow_wolf"></a>`shadow_wolf` | Older edition | [17.5 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/shadow_wolf.zip) |
+| 85 · Skate Cadet | <a id="shell-skate_cadet"></a>`skate_cadet` | Awaiting review | [1.2 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/skate_cadet.zip) |
+| 86 · Slingshot Inventor | <a id="shell-slingshot_inventor"></a>`slingshot_inventor` | Remake queued | [2.0 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/slingshot_inventor.zip) |
+| 87 · Soul Bard | <a id="shell-soul_bard"></a>`soul_bard` | Remake queued | [1.3 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/soul_bard.zip) |
+| 88 · Spatial Surgeon | <a id="shell-spatial_surgeon"></a>`spatial_surgeon` | Remake queued | [6.1 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/spatial_surgeon.zip) |
 | 11 · Starlight Witch | <a id="shell-starlight_witch"></a>`starlight_witch` | Awaiting review | built-in |
-| 89 · Steam Brawler | <a id="shell-steam_brawler"></a>`steam_brawler` | Awaiting review | [16.4 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/steam_brawler.zip) |
-| 90 · Steam Bruiser | <a id="shell-steam_bruiser"></a>`steam_bruiser` | Awaiting review | [16.4 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/steam_bruiser.zip) |
-| 91 · Sun Liberator | <a id="shell-sun_liberator"></a>`sun_liberator` | Older edition | [39.9 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/sun_liberator.zip) |
-| 92 · Thorn Assassin | <a id="shell-thorn_assassin"></a>`thorn_assassin` | Awaiting review | [28.6 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/thorn_assassin.zip) |
-| 94 · Triple Blade Wanderer | <a id="shell-triple_blade_wanderer"></a>`triple_blade_wanderer` | Remake queued | [1.5 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/triple_blade_wanderer.zip) |
+| 90 · Steam Brawler | <a id="shell-steam_brawler"></a>`steam_brawler` | Awaiting review | [16.4 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/steam_brawler.zip) |
+| 91 · Steam Bruiser | <a id="shell-steam_bruiser"></a>`steam_bruiser` | Awaiting review | [16.4 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/steam_bruiser.zip) |
+| 92 · Sun Liberator | <a id="shell-sun_liberator"></a>`sun_liberator` | Older edition | [39.9 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/sun_liberator.zip) |
+| 93 · Thorn Assassin | <a id="shell-thorn_assassin"></a>`thorn_assassin` | Awaiting review | [28.6 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/thorn_assassin.zip) |
+| 95 · Triple Blade Wanderer | <a id="shell-triple_blade_wanderer"></a>`triple_blade_wanderer` | Remake queued | [1.5 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/triple_blade_wanderer.zip) |
 | 13 · Vesper | <a id="shell-vesper"></a>`vesper` | Awaiting review | built-in |
-| 95 · Vocal Cyber Idol | <a id="shell-vocal_cyber_idol"></a>`vocal_cyber_idol` | Remake queued | [15.9 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/vocal_cyber_idol.zip) |
-| 96 · Weather Navigator | <a id="shell-weather_navigator"></a>`weather_navigator` | Remake queued | [1.6 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/weather_navigator.zip) |
-| 97 · Yor · ShellLoom HD | <a id="shell-yor_plugsuit_hd"></a>`yor_plugsuit_hd` | 38/110 required actions | [59.5 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/yor_plugsuit_hd.zip) |
-| 98 · Yor · ShellLoom-latest | <a id="shell-yor_plugsuit"></a>`yor_plugsuit` | Awaiting review | [58.5 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/yor_plugsuit.zip) |
-| 99 · Yor · Thorn Princess HD | <a id="shell-yor_thorn_dress_hd"></a>`yor_thorn_dress_hd` | 38/110 required actions | [14.4 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/yor_thorn_dress_hd.zip) |
+| 96 · Vocal Cyber Idol | <a id="shell-vocal_cyber_idol"></a>`vocal_cyber_idol` | Remake queued | [15.9 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/vocal_cyber_idol.zip) |
+| 97 · Weather Navigator | <a id="shell-weather_navigator"></a>`weather_navigator` | Remake queued | [1.6 MB](https://raw.githubusercontent.com/Set0ri/Shelldex/d26941fc8701a7caf29fa01bd137825b444037b1/zips/weather_navigator.zip) |
+| 98 · Yor · ShellLoom HD | <a id="shell-yor_plugsuit_hd"></a>`yor_plugsuit_hd` | 38/110 required actions | [59.5 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/yor_plugsuit_hd.zip) |
+| 99 · Yor · ShellLoom-latest | <a id="shell-yor_plugsuit"></a>`yor_plugsuit` | Awaiting review | [58.5 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/yor_plugsuit.zip) |
+| 100 · Yor · Thorn Princess HD | <a id="shell-yor_thorn_dress_hd"></a>`yor_thorn_dress_hd` | 38/110 required actions | [14.4 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/yor_thorn_dress_hd.zip) |
 
 ## To do (1)
 
