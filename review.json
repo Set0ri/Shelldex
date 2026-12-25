@@ -814,5 +814,13 @@
     "detail": "114 actions · 229 transitions · Lantern Ink 3D",
     "starter": true,
     "source": "download"
+  },
+  {
+    "slug": "mote_ginkgo",
+    "name": "Mote · Ginkgo",
+    "status": "Approved",
+    "detail": "114 actions · 229 transitions · Ginkgo 3D",
+    "starter": true,
+    "source": "download"
   }
 ]
