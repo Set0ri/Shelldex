@@ -497,10 +497,10 @@
   },
   {
     "slug": "yor_plugsuit_hd",
-    "name": "Yor · ShellLoom HD",
+    "name": "Yor · Plugsuit HD",
     "status": "Needs work",
     "detail": "38/110 required actions",
-    "starter": false,
+    "starter": true,
     "source": "download"
   },
   {
@@ -820,6 +820,14 @@
     "name": "Mote · Ginkgo",
     "status": "Approved",
     "detail": "114 actions · 229 transitions · Ginkgo 3D",
+    "starter": true,
+    "source": "download"
+  },
+  {
+    "slug": "kirby_painted",
+    "name": "Kirby · Painted",
+    "status": "Approved",
+    "detail": "114 actions · 5,416 frames · Painted",
     "starter": true,
     "source": "download"
   }
