@@ -336,14 +336,6 @@
     "source": "download"
   },
   {
-    "slug": "thorn_assassin",
-    "name": "Thorn Assassin",
-    "status": "Needs work",
-    "detail": "Awaiting review",
-    "starter": false,
-    "source": "download"
-  },
-  {
     "slug": "triple_blade_wanderer",
     "name": "Triple Blade Wanderer",
     "status": "Needs work",
@@ -488,27 +480,11 @@
     "source": "download"
   },
   {
-    "slug": "yor_plugsuit",
-    "name": "Yor · ShellLoom-latest",
-    "status": "Needs work",
-    "detail": "Awaiting review",
-    "starter": false,
-    "source": "download"
-  },
-  {
     "slug": "yor_plugsuit_hd",
-    "name": "Yor · Plugsuit HD",
+    "name": "Yor Plugsuit",
     "status": "Needs work",
     "detail": "38/110 required actions",
     "starter": true,
-    "source": "download"
-  },
-  {
-    "slug": "yor_thorn_dress_hd",
-    "name": "Yor · Thorn Princess HD",
-    "status": "Needs work",
-    "detail": "38/110 required actions",
-    "starter": false,
     "source": "download"
   },
   {
