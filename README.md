@@ -6,6 +6,8 @@ On desktop, open **Shelldex → Browse packs**, select a shell and choose **Inst
 
 Orbi Navy and Orbi Pink are separate characters. Orbi Navy has Classic and Blue Hour styles. Orbi Pink has Classic and Sugar Orbit. Each can be deployed independently.
 
+[Oden](#shell-nightlight_pastoral_hd) rests his front paws over a ledge in all five growth stages. Use Visual Scan or drag him onto a window or panel edge.
+
 [Brio · Lantern Ink](#shell-brio_lantern_ink) adds 114 actions and 229 transitions. It has its own starter slot and keeps the original Brio available.
 
 [Kirby · Painted](#shell-kirby_painted) brings 114 actions to the starter collection. [Yor Plugsuit](#shell-yor_plugsuit_hd) uses the original HD artwork. Older Yor editions are archived. Her classic action set is still under review.
@@ -74,7 +76,7 @@ Read each pack’s author and license in the registry and its manifest. Packs ma
 | 47 · ★ Kirby · Painted | <a id="shell-kirby_painted"></a>`kirby_painted` | 114 actions · 5,416 frames | [249.8 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.26/kirby_painted.zip) |
 | 62 · ★ Mote · Ginkgo | <a id="shell-mote_ginkgo"></a>`mote_ginkgo` | 114 actions + 229 transitions | [247.6 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.25/mote_ginkgo.zip) |
 | 63 · ★ Mother | <a id="shell-mother"></a>`mother` | 114 actions · 5,128 frames | [163.0 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.19/mother.zip) |
-| 69 · ★ Oden | <a id="shell-nightlight_pastoral_hd"></a>`nightlight_pastoral_hd` | 67/67 required actions | [975.0 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/nightlight_pastoral_hd.zip) |
+| 69 · ★ Oden | <a id="shell-nightlight_pastoral_hd"></a>`nightlight_pastoral_hd` | 67/67 required actions | [1070.5 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.28/nightlight_pastoral_hd.zip) |
 | 03 · ★ Orbi Navy | <a id="shell-orbi_navy"></a>`orbi_navy` | Classic moves | built-in |
 | 71 · ★ Orbi Navy · Blue Hour | <a id="shell-orbi_navy_3x"></a>`orbi_navy_3x` | 110/110 required actions | [53.5 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/orbi_navy_3x.zip) |
 | 04 · ★ Orbi Pink | <a id="shell-orbi_pink"></a>`orbi_pink` | Classic moves | built-in |
