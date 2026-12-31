@@ -42,6 +42,16 @@ for row in active['shells']:
     if row.get('previewRef'):
         assert re.fullmatch('[0-9a-f]{40}', row['previewRef']), row['slug']
         assert (root / 'previews' / (row['slug'] + '.png')).is_file()
+    if 'previewActions' in row:
+        actions = row['previewActions']
+        assert row.get('previewRef') and isinstance(actions, list) and len(actions) <= 6, row['slug']
+        assert len(set(actions)) == len(actions), row['slug']
+        for action in actions:
+            assert re.fullmatch('[a-z0-9][a-z0-9_-]{0,79}', action), action
+            assert 'actions' not in row or action in row['actions'], action
+            sample = root / 'previews' / row['slug'] / (action + '.gif')
+            with sample.open('rb') as stream:
+                assert stream.read(6) in (b'GIF87a', b'GIF89a'), sample
 print(f'Checked {len(rows)} public shells and {len(starters)} starters.')
 if sys.argv[1:] == ['--registry-only']:
     sys.exit(0)

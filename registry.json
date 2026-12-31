@@ -5205,7 +5205,14 @@
       ],
       "status": "Playback pending",
       "starter": true,
-      "previewRef": "8112a02de16c084f43fdca6479758ac38d08368e",
+      "previewRef": "1e7a0e95fb3397f82dc44d30677a18cbbecb0cc1",
+      "previewActions": [
+        "idle",
+        "walk",
+        "run",
+        "ledge_sit",
+        "ledge_dangle"
+      ],
       "starterOrder": 47
     },
     {
@@ -5360,13 +5367,14 @@
       "sha256": "13056b93ca6a3686c802936173d1314f6adff4e3ae1b01e93246c71c0f254700",
       "zipFile": "zips/ino_apricot_bloom.zip",
       "downloadUrl": "https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.31-ino-apricot-bloom/ino_apricot_bloom.zip",
-      "previewRef": "dd2eb4b9ec27bff9efffabe69724ff8e8354571b",
+      "previewRef": "1e7a0e95fb3397f82dc44d30677a18cbbecb0cc1",
       "previewActions": [
         "idle",
         "walk",
         "run",
         "wave",
-        "dance"
+        "dance",
+        "ledge_dangle"
       ],
       "starterOrder": 48
     }

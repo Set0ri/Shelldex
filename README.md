@@ -18,6 +18,8 @@ Orbi Navy and Orbi Pink are separate characters. Orbi Navy has Classic and Blue 
 
 [Ino · Apricot Bloom](#shell-ino_apricot_bloom) by Monkey D. Zer0 is the default Ino style for new desktop profiles. Both Apricot styles are starters. Bloom includes 114 transparent animations at 1440 × 1440 and 24 fps.
 
+In both Apricot styles, open the card’s action menu to preview **Hang from an edge**. On desktop, run **Visual Scan** and right-click Ino to choose **Hang from an edge**. While she hangs, choose **Move left**, **Hold still**, **Move right** or **Hop down**.
+
 ## Register a community shell
 
 Add one entry to `shells` and update `count`. Use a permanent lowercase slug, its `_shimeji` ID, a name, creator, artwork terms, byte size and SHA-256. Link the ZIP to a pinned commit in this repository or a release asset. Use the same registration process for every rendering style and action profile. Keep private artwork and unpublished downloads out of the public registry.
