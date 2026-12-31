@@ -20,6 +20,9 @@ rows = active['shells'] + included
 assert len({r['id'] for r in rows}) == len({r['slug'] for r in rows}) == len(rows)
 assert all(not r.get('localOnly') for r in rows)
 by_slug = {row['slug']: row for row in rows}
+for slug, style in [('brio_lantern_ink', 'Lantern Ink'), ('brio_24fps', 'Classic')]:
+    row = by_slug[slug]
+    assert (row['family'], row['variation']) == ('Brio', style) and row['starter'], slug
 for base, family, edition in [('orbi_navy', 'Orbi Navy', 'Blue Hour'), ('orbi_pink', 'Orbi Pink', 'Sugar Orbit')]:
     for slug, style in [(base, 'Classic'), (base + '_3x', edition)]:
         row = by_slug[slug]

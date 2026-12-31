@@ -2162,6 +2162,8 @@
       "id": "brio_24fps_shimeji",
       "name": "Brio",
       "shortName": "Brio",
+      "family": "Brio",
+      "variation": "Classic",
       "archetype": "HYPERACTIVE",
       "category": "Mascots & Cyber",
       "palette": {
