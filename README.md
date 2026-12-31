@@ -8,7 +8,7 @@ Orbi Navy and Orbi Pink are separate characters. Orbi Navy has Classic and Blue 
 
 [Oden](#shell-nightlight_pastoral_hd) rests his front paws over a ledge in all five growth stages. Use Visual Scan or drag him onto a window or panel edge.
 
-[Brio · Lantern Ink](#shell-brio_lantern_ink) adds 114 actions and 229 transitions. It has its own starter slot and keeps the original Brio available.
+[Lantern Ink](#shell-brio_lantern_ink) is the default style on Brio’s card. Choose [Classic](#shell-brio_24fps) from the same card to switch back. Both editions keep their own starter IDs and downloads.
 
 [Kirby · Painted](#shell-kirby_painted) brings 114 actions to the starter collection. [Yor Plugsuit](#shell-yor_plugsuit_hd) uses the original HD artwork. Older Yor editions are archived. Her classic action set is still under review.
 
