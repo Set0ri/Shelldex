@@ -5354,7 +5354,7 @@
         "yawn"
       ],
       "status": "Playback pending",
-      "starter": false,
+      "starter": true,
       "frameCount": 5209,
       "sizeBytes": 2129797889,
       "sha256": "13056b93ca6a3686c802936173d1314f6adff4e3ae1b01e93246c71c0f254700",
@@ -5367,7 +5367,8 @@
         "run",
         "wave",
         "dance"
-      ]
+      ],
+      "starterOrder": 48
     }
   ],
   "included": [

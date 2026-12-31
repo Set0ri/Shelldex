@@ -820,7 +820,7 @@
     "name": "Ino · Apricot Bloom",
     "status": "Playback pending",
     "detail": "114 actions · 5,209 frames · 1440p",
-    "starter": false,
+    "starter": true,
     "source": "download"
   }
 ]

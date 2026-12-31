@@ -1,6 +1,6 @@
 # ShellDex
 
-Browse 102 companions for [GhostShell](https://github.com/Set0ri/GhostShell-OSS). The 89 downloads include HD editions of Mother and Kaajal. Builds with their offline versions can use the same entries to upgrade. A star marks one of the 47 starters. Saved Yor selections open Yor Plugsuit in the current desktop app.
+Browse 102 companions for [GhostShell](https://github.com/Set0ri/GhostShell-OSS). The 89 downloads include HD editions of Mother and Kaajal. Builds with their offline versions can use the same entries to upgrade. A star marks one of the 48 starters. Saved Yor selections open Yor Plugsuit in the current desktop app.
 
 On desktop, open **Shelldex → Browse packs**, select a shell and choose **Install**. Downloadable starters appear in **Starters** once installed. You can also save the matching ZIP in `Shelldex/zips/` beside the app checkout to install offline. The app reads [registry.json](registry.json), remembers the last valid catalog for offline browsing and verifies each download before installation.
 
@@ -16,7 +16,7 @@ Orbi Navy and Orbi Pink are separate characters. Orbi Navy has Classic and Blue 
 
 [Ino · Apricot Silk](#shell-ino_apricot_silk) has at least 16 distinct drawings in each of her 114 actions. Her golden braid follows through on a sprint, a pirouette and an iris strike.
 
-[Ino · Apricot Bloom](#shell-ino_apricot_bloom) is an optional Ino Yamanaka style by Monkey D. Zer0. It includes 114 transparent animations at 1440 × 1440 and 24 fps.
+[Ino · Apricot Bloom](#shell-ino_apricot_bloom) by Monkey D. Zer0 is the default Ino style for new desktop profiles. Both Apricot styles are starters. Bloom includes 114 transparent animations at 1440 × 1440 and 24 fps.
 
 ## Register a community shell
 
@@ -48,7 +48,7 @@ Read each pack’s author and license in the registry and its manifest. Packs ma
 | 29 · ★ Ekko · Firelight | <a id="shell-ekko_firelight_3x"></a>`ekko_firelight_3x` | 114 actions | [83.3 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/ekko_firelight_3x.zip) |
 | 39 · ★ Gojo · Infinity | <a id="shell-gojo_infinity_3x"></a>`gojo_infinity_3x` | 114 actions | [72.9 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/gojo_infinity_3x.zip) |
 | 43 · ★ Ignis · Papercraft | <a id="shell-ignis_papercraft_3x"></a>`ignis_papercraft_3x` | 114 actions | [295.8 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/ignis_papercraft_3x.zip) |
-| 45 · Ino · Apricot Bloom | <a id="shell-ino_apricot_bloom"></a>`ino_apricot_bloom` | 114 actions · 5,209 frames · 1440p | [2129.8 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.31-ino-apricot-bloom/ino_apricot_bloom.zip) |
+| 45 · ★ Ino · Apricot Bloom | <a id="shell-ino_apricot_bloom"></a>`ino_apricot_bloom` | 114 actions · 5,209 frames · 1440p | [2129.8 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.31-ino-apricot-bloom/ino_apricot_bloom.zip) |
 | 46 · ★ Ino · Apricot Silk | <a id="shell-ino_apricot_silk"></a>`ino_apricot_silk` | 114 actions · 5,263 frames · Apricot Silk | [331.0 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.31/ino_apricot_silk.zip) |
 | 59 · ★ Makima | <a id="shell-makima_24fps"></a>`makima_24fps` | 114 actions | [155.5 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/makima_24fps.zip) |
 | 63 · ★ Mote | <a id="shell-mote_24fps"></a>`mote_24fps` | 114 actions | [266.9 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/mote_24fps.zip) |
