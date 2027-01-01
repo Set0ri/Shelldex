@@ -822,5 +822,45 @@
     "detail": "114 actions · 5,209 frames · 1440p",
     "starter": true,
     "source": "download"
+  },
+  {
+    "slug": "goku",
+    "name": "Goku",
+    "status": "Approved",
+    "detail": "115 actions · 13,632 frames · 36 transformations",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "hinata_24fps",
+    "name": "Hinata Hyuga",
+    "status": "Playback pending",
+    "detail": "114 actions · 1,174 frames",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "boa_hancock_amber_dream",
+    "name": "Boa Hancock · Amber Dream",
+    "status": "Playback pending",
+    "detail": "114 actions · 5,176 frames",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "boa_hancock_ink_pond",
+    "name": "Boa Hancock · Ink Pond",
+    "status": "Playback pending",
+    "detail": "114 actions · 5,176 frames",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "ino_yamanaka",
+    "name": "Ino · Violet",
+    "status": "Approved",
+    "detail": "114 actions · 4,392 frames",
+    "starter": false,
+    "source": "download"
   }
 ]
