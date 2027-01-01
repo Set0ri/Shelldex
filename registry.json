@@ -1591,7 +1591,7 @@
       "status": "Needs work",
       "starter": true,
       "previewRef": "c7b0e1482b45a18cdfbd2394533a52affc08024f",
-      "starterOrder": 46
+      "starterOrder": 48
     },
     {
       "slug": "zero_two_mesh_hd_v2",
@@ -4474,7 +4474,7 @@
       "clipFiles": 228,
       "status": "Approved",
       "previewRef": "ad1546d32d9c52d3227a587630c80636338561b5",
-      "starterOrder": 42,
+      "starterOrder": 44,
       "actions": [
         "idle",
         "walk",
@@ -4744,7 +4744,7 @@
       "status": "Approved",
       "starter": true,
       "previewRef": "b30ae4703c384e17cd407b5ca08668c058779875",
-      "starterOrder": 43,
+      "starterOrder": 45,
       "transitionCount": 229,
       "transitionFrameCount": 1964,
       "transitionRoutes": 176
@@ -4901,7 +4901,7 @@
       "status": "Approved",
       "starter": true,
       "previewRef": "b5a8fdc0039fd5e845bd48e2235f402500f3782a",
-      "starterOrder": 44,
+      "starterOrder": 46,
       "transitionCount": 229,
       "transitionFrameCount": 1964,
       "transitionRoutes": 176
@@ -5054,7 +5054,7 @@
       "status": "Approved",
       "starter": true,
       "previewRef": "c7b0e1482b45a18cdfbd2394533a52affc08024f",
-      "starterOrder": 45
+      "starterOrder": 47
     },
     {
       "slug": "ino_apricot_silk",
@@ -5215,7 +5215,7 @@
         "ledge_sit",
         "ledge_dangle"
       ],
-      "starterOrder": 47
+      "starterOrder": 51
     },
     {
       "slug": "ino_apricot_bloom",
@@ -5378,7 +5378,7 @@
         "dance",
         "ledge_dangle"
       ],
-      "starterOrder": 48
+      "starterOrder": 52
     },
     {
       "slug": "goku",
@@ -5537,8 +5537,9 @@
         "spirit_bomb"
       ],
       "status": "Approved",
-      "starter": false,
-      "formCount": 36
+      "starter": true,
+      "formCount": 36,
+      "starterOrder": 49
     },
     {
       "slug": "hinata_24fps",
@@ -5695,9 +5696,10 @@
         "dance"
       ],
       "status": "Playback pending",
-      "starter": false,
+      "starter": true,
       "family": "Hinata",
-      "variation": "Hyuga"
+      "variation": "Hyuga",
+      "starterOrder": 53
     },
     {
       "slug": "boa_hancock_amber_dream",
@@ -5855,9 +5857,10 @@
         "dance"
       ],
       "status": "Playback pending",
-      "starter": false,
+      "starter": true,
       "family": "Boa Hancock",
-      "variation": "Amber Dream"
+      "variation": "Amber Dream",
+      "starterOrder": 43
     },
     {
       "slug": "boa_hancock_ink_pond",
@@ -6015,9 +6018,10 @@
         "dance"
       ],
       "status": "Playback pending",
-      "starter": false,
+      "starter": true,
       "family": "Boa Hancock",
-      "variation": "Ink Pond"
+      "variation": "Ink Pond",
+      "starterOrder": 42
     },
     {
       "slug": "ino_yamanaka",
@@ -6175,9 +6179,10 @@
         "dance"
       ],
       "status": "Approved",
-      "starter": false,
+      "starter": true,
       "family": "Ino Yamanaka",
-      "variation": "Violet"
+      "variation": "Violet",
+      "starterOrder": 50
     }
   ],
   "included": [

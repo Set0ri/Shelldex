@@ -1,8 +1,8 @@
 # ShellDex
 
-Browse 107 companions for [GhostShell](https://github.com/Set0ri/GhostShell-OSS). The 94 downloads include HD editions of Mother and Kaajal. Builds with their offline versions can use the same entries to upgrade. A star marks one of the 48 starters. Saved Yor selections open Yor Plugsuit in the current desktop app.
+Browse 107 companions for [GhostShell](https://github.com/Set0ri/GhostShell-OSS). The 94 downloads include HD editions of Mother and Kaajal. Builds with their offline versions can use the same entries to upgrade. A star marks one of the 53 desktop starters. Saved Yor selections open Yor Plugsuit in the current desktop app.
 
-On desktop, open **Shelldex → Browse packs**, select a shell and choose **Install**. Downloadable starters appear in **Starters** once installed. You can also save the matching ZIP in `Shelldex/zips/` beside the app checkout to install offline. The app reads [registry.json](registry.json), remembers the last valid catalog for offline browsing and verifies each download before installation.
+On desktop, open **Shelldex → Browse packs**, select a shell and choose **Install**. The desktop starter collection has 53 editions across 38 cards. You can also save the matching ZIP in `Shelldex/zips/` beside the app checkout to install offline. The app reads [registry.json](registry.json), remembers the last valid catalog for offline browsing and verifies each download before installation.
 
 Orbi Navy and Orbi Pink are separate characters. Orbi Navy has Classic and Blue Hour styles. Orbi Pink has Classic and Sugar Orbit. Each can be deployed independently.
 
@@ -20,7 +20,7 @@ Orbi Navy and Orbi Pink are separate characters. Orbi Navy has Classic and Blue 
 
 In both Apricot styles, open the card’s action menu to preview **Hang from an edge**. On desktop, run **Visual Scan** and right-click Ino to choose **Hang from an edge**. While she hangs, choose **Move left**, **Hold still**, **Move right** or **Hop down**.
 
-[Goku](#shell-goku) brings 36 transformations and a Spirit Bomb. [Hinata Hyuga](#shell-hinata_24fps) joins the collection alongside two Boa Hancock styles, [Amber Dream](#shell-boa_hancock_amber_dream) and [Ink Pond](#shell-boa_hancock_ink_pond). [Violet](#shell-ino_yamanaka) is a third Ino style. All five are optional downloads.
+[Goku](#shell-goku) brings 36 transformations and a Spirit Bomb. [Hinata Hyuga](#shell-hinata_24fps) joins the collection alongside two Boa Hancock styles, [Amber Dream](#shell-boa_hancock_amber_dream) and [Ink Pond](#shell-boa_hancock_ink_pond). [Violet](#shell-ino_yamanaka) is a third Ino style. New desktop builds include all five as starters.
 
 ## Register a community shell
 
@@ -47,13 +47,13 @@ Read each pack’s author and license in the registry and its manifest. Packs ma
 | Shell | ID | Review | Install |
 | --- | --- | --- | --- |
 | 17 · ★ Black Nika | <a id="shell-black_nika_4x"></a>`black_nika_4x` | 115 actions | [302.2 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/black_nika_4x.zip) |
-| 18 · Boa Hancock · Amber Dream | <a id="shell-boa_hancock_amber_dream"></a>`boa_hancock_amber_dream` | 114 actions · 5,176 frames | [293.8 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2027.01.01-five-editions/boa_hancock_amber_dream.zip) |
-| 19 · Boa Hancock · Ink Pond | <a id="shell-boa_hancock_ink_pond"></a>`boa_hancock_ink_pond` | 114 actions · 5,176 frames | [282.5 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2027.01.01-five-editions/boa_hancock_ink_pond.zip) |
+| 18 · ★ Boa Hancock · Amber Dream | <a id="shell-boa_hancock_amber_dream"></a>`boa_hancock_amber_dream` | 114 actions · 5,176 frames | [293.8 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2027.01.01-five-editions/boa_hancock_amber_dream.zip) |
+| 19 · ★ Boa Hancock · Ink Pond | <a id="shell-boa_hancock_ink_pond"></a>`boa_hancock_ink_pond` | 114 actions · 5,176 frames | [282.5 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2027.01.01-five-editions/boa_hancock_ink_pond.zip) |
 | 22 · ★ C.C. · Lily & Pilot | <a id="shell-cc_paper_lily_3x"></a>`cc_paper_lily_3x` | 114 actions | [197.6 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/cc_paper_lily_3x.zip) |
 | 30 · ★ Cyber TA · Clover | <a id="shell-cyber_ta_v12b_3x"></a>`cyber_ta_v12b_3x` | 114 actions | [75.1 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/cyber_ta_v12b_3x.zip) |
 | 31 · ★ Ekko · Firelight | <a id="shell-ekko_firelight_3x"></a>`ekko_firelight_3x` | 114 actions | [83.3 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/ekko_firelight_3x.zip) |
 | 41 · ★ Gojo · Infinity | <a id="shell-gojo_infinity_3x"></a>`gojo_infinity_3x` | 114 actions | [72.9 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/gojo_infinity_3x.zip) |
-| 45 · Hinata Hyuga | <a id="shell-hinata_24fps"></a>`hinata_24fps` | 114 actions · 1,174 frames | [467.7 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2027.01.01-five-editions/hinata_24fps.zip) |
+| 45 · ★ Hinata Hyuga | <a id="shell-hinata_24fps"></a>`hinata_24fps` | 114 actions · 1,174 frames | [467.7 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2027.01.01-five-editions/hinata_24fps.zip) |
 | 47 · ★ Ignis · Papercraft | <a id="shell-ignis_papercraft_3x"></a>`ignis_papercraft_3x` | 114 actions | [295.8 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.17/ignis_papercraft_3x.zip) |
 | 49 · ★ Ino · Apricot Bloom | <a id="shell-ino_apricot_bloom"></a>`ino_apricot_bloom` | 114 actions · 5,209 frames · 1440p | [2129.8 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.31-ino-apricot-bloom/ino_apricot_bloom.zip) |
 | 50 · ★ Ino · Apricot Silk | <a id="shell-ino_apricot_silk"></a>`ino_apricot_silk` | 114 actions · 5,263 frames · Apricot Silk | [331.0 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.31/ino_apricot_silk.zip) |
@@ -78,9 +78,9 @@ Read each pack’s author and license in the registry and its manifest. Packs ma
 | 35 · ★ Eris | <a id="shell-ruby_pastoral_hd"></a>`ruby_pastoral_hd` | 110/110 required actions | [805.3 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/ruby_pastoral_hd.zip) |
 | 02 · ★ Ghost | <a id="shell-ghostshell_ghost"></a>`ghostshell_ghost` | Classic moves | built-in |
 | 01 · ★ GhostShell | <a id="shell-ghostshell"></a>`ghostshell` | Classic moves | built-in |
-| 42 · Goku | <a id="shell-goku"></a>`goku` | 115 actions · 13,632 frames · 36 transformations | [528.9 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2027.01.01-five-editions/goku.zip) |
+| 42 · ★ Goku | <a id="shell-goku"></a>`goku` | 115 actions · 13,632 frames · 36 transformations | [528.9 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2027.01.01-five-editions/goku.zip) |
 | 44 · ★ Hina | <a id="shell-viper_lantern_3x"></a>`viper_lantern_3x` | 110/110 required actions | [68.7 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/viper_lantern_3x.zip) |
-| 51 · Ino · Violet | <a id="shell-ino_yamanaka"></a>`ino_yamanaka` | 114 actions · 4,392 frames | [164.4 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2027.01.01-five-editions/ino_yamanaka.zip) |
+| 51 · ★ Ino · Violet | <a id="shell-ino_yamanaka"></a>`ino_yamanaka` | 114 actions · 4,392 frames | [164.4 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2027.01.01-five-editions/ino_yamanaka.zip) |
 | 52 · ★ Kaajal | <a id="shell-kaajal"></a>`kaajal` | 118 actions · 5,320 frames | [281.4 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.19/kaajal.zip) |
 | 53 · ★ Kaori · Ember Koi | <a id="shell-kaori_pastoral_3x"></a>`kaori_pastoral_3x` | 110/110 required actions | [59.3 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.15/kaori_pastoral_3x.zip) |
 | 54 · ★ Kirby · Painted | <a id="shell-kirby_painted"></a>`kirby_painted` | 114 actions · 5,416 frames | [249.8 MB](https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.26/kirby_painted.zip) |

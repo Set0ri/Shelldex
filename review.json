@@ -828,7 +828,7 @@
     "name": "Goku",
     "status": "Approved",
     "detail": "115 actions · 13,632 frames · 36 transformations",
-    "starter": false,
+    "starter": true,
     "source": "download"
   },
   {
@@ -836,7 +836,7 @@
     "name": "Hinata Hyuga",
     "status": "Playback pending",
     "detail": "114 actions · 1,174 frames",
-    "starter": false,
+    "starter": true,
     "source": "download"
   },
   {
@@ -844,7 +844,7 @@
     "name": "Boa Hancock · Amber Dream",
     "status": "Playback pending",
     "detail": "114 actions · 5,176 frames",
-    "starter": false,
+    "starter": true,
     "source": "download"
   },
   {
@@ -852,7 +852,7 @@
     "name": "Boa Hancock · Ink Pond",
     "status": "Playback pending",
     "detail": "114 actions · 5,176 frames",
-    "starter": false,
+    "starter": true,
     "source": "download"
   },
   {
@@ -860,7 +860,7 @@
     "name": "Ino · Violet",
     "status": "Approved",
     "detail": "114 actions · 4,392 frames",
-    "starter": false,
+    "starter": true,
     "source": "download"
   }
 ]
